@@ -1,0 +1,927 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Greonomy - Digital Sustainability Twin Architecture</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="components.css">
+    <link rel="stylesheet" href="components2.css">
+    <link rel="stylesheet" href="animations.css">
+    <link rel="stylesheet" href="sections.css">
+    <link rel="stylesheet" href="sections2.css">
+    <link rel="stylesheet" href="sections3.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <!-- Animated Background -->
+    <div class="bg-animation">
+        <div class="bg-gradient"></div>
+        <div class="floating-shapes">
+            <div class="shape shape-1"></div>
+            <div class="shape shape-2"></div>
+            <div class="shape shape-3"></div>
+            <div class="shape shape-4"></div>
+            <div class="shape shape-5"></div>
+        </div>
+    </div>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="logo">
+            <div class="logo-icon">🌿</div>
+            <span class="logo-text">GREONOMY</span>
+        </div>
+        <h1 class="header-title">Digital Sustainability Twin Architecture</h1>
+        <p class="header-subtitle">AI-Powered Lifecycle Assessment Platform for Sustainable Manufacturing</p>
+    </header>
+
+    <!-- Main Container -->
+    <main class="main-container">
+
+        <!-- Section 1: User Entry Points -->
+        <section class="architecture-section" id="entry-points">
+            <div class="section-header">
+                <div class="section-number">01</div>
+                <h2>User Entry Points</h2>
+                <p>Multiple ways for users to interact with the platform</p>
+            </div>
+
+            <div class="entry-points-grid">
+                <!-- CAD Upload -->
+                <div class="entry-card glass-card" data-type="cad">
+                    <div class="card-glow"></div>
+                    <div class="card-icon">📐</div>
+                    <h3>CAD Upload</h3>
+                    <p class="card-description">Upload STEP, IGES, STL, DXF files or BOM spreadsheets</p>
+                    <div class="card-features">
+                        <span class="feature-tag">STEP/IGES</span>
+                        <span class="feature-tag">STL/DXF</span>
+                        <span class="feature-tag">CSV/Excel</span>
+                    </div>
+                    <div class="card-arrow">→</div>
+                </div>
+
+                <!-- Material Code Search -->
+                <div class="entry-card glass-card" data-type="search">
+                    <div class="card-glow"></div>
+                    <div class="card-icon">🔍</div>
+                    <h3>Material Code Search</h3>
+                    <p class="card-description">Enter material codes for instant lookup and analysis</p>
+                    <div class="card-features">
+                        <span class="feature-tag">UUID Lookup</span>
+                        <span class="feature-tag">Code Match</span>
+                        <span class="feature-tag">Fuzzy Search</span>
+                    </div>
+                    <div class="card-arrow">→</div>
+                </div>
+
+                <!-- Natural Language Query -->
+                <div class="entry-card glass-card" data-type="nlp">
+                    <div class="card-glow"></div>
+                    <div class="card-icon">💬</div>
+                    <h3>Natural Language Query</h3>
+                    <p class="card-description">"Find eco-friendly materials for battery enclosure"</p>
+                    <div class="card-features">
+                        <span class="feature-tag">AI-Powered</span>
+                        <span class="feature-tag">Context-Aware</span>
+                        <span class="feature-tag">Semantic</span>
+                    </div>
+                    <div class="card-arrow">→</div>
+                </div>
+            </div>
+
+            <!-- Flow Arrow -->
+            <div class="flow-connector">
+                <div class="connector-line"></div>
+                <div class="connector-arrow">▼</div>
+            </div>
+        </section>
+
+        <!-- Section 2: AI Intake Layer -->
+        <section class="architecture-section" id="ai-intake">
+            <div class="section-header">
+                <div class="section-number">02</div>
+                <h2>🧠 AI Intake Layer</h2>
+                <p>Universal Parser - Intelligent processing of all inputs</p>
+            </div>
+
+            <div class="ai-intake-container glass-card-dark">
+                <div class="intake-header">
+                    <div class="pulse-indicator"></div>
+                    <span>PROCESSING ENGINE</span>
+                </div>
+
+                <div class="intake-modules">
+                    <div class="intake-module">
+                        <div class="module-icon">⚙️</div>
+                        <h4>CAD → BOM Extraction</h4>
+                        <p>FreeCAD/pythonOCC parsing</p>
+                        <div class="module-status active">Active</div>
+                    </div>
+                    <div class="intake-module">
+                        <div class="module-icon">🔗</div>
+                        <h4>NLP Material Matcher</h4>
+                        <p>Semantic embeddings + cosine similarity</p>
+                        <div class="module-status active">Active</div>
+                    </div>
+                    <div class="intake-module">
+                        <div class="module-icon">🎯</div>
+                        <h4>Query Understanding</h4>
+                        <p>Intent classification + entity extraction</p>
+                        <div class="module-status active">Active</div>
+                    </div>
+                    <div class="intake-module">
+                        <div class="module-icon">📊</div>
+                        <h4>Confidence Scoring</h4>
+                        <p>Match quality assessment (0-100%)</p>
+                        <div class="module-status active">Active</div>
+                    </div>
+                </div>
+
+                <div class="intake-output">
+                    <div class="output-label">OUTPUT</div>
+                    <div class="output-items">
+                        <span>Extracted Components</span>
+                        <span>Material Matches</span>
+                        <span>Confidence Scores</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Sub-processors -->
+            <div class="sub-processors">
+                <div class="processor-card">
+                    <div class="processor-icon">🔀</div>
+                    <h4>Decomposition Engine</h4>
+                    <ul>
+                        <li>GREET/JRC/CFB Framework</li>
+                        <li>Component Hierarchy</li>
+                        <li>System Boundary Definition</li>
+                    </ul>
+                </div>
+                <div class="processor-card">
+                    <div class="processor-icon">🧲</div>
+                    <h4>Material Matching</h4>
+                    <ul>
+                        <li>Semantic Embeddings</li>
+                        <li>Fuzzy String Match</li>
+                        <li>Registry Linking</li>
+                    </ul>
+                </div>
+                <div class="processor-card">
+                    <div class="processor-icon">❓</div>
+                    <h4>Uncertainty Resolver</h4>
+                    <ul>
+                        <li>Human-in-Loop</li>
+                        <li>Admin Queue</li>
+                        <li>Confidence Thresholds</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="flow-connector">
+                <div class="connector-line"></div>
+                <div class="connector-arrow">▼</div>
+            </div>
+        </section>
+
+        <!-- Section 3: Material Registry (Core) -->
+        <section class="architecture-section" id="material-registry">
+            <div class="section-header">
+                <div class="section-number">03</div>
+                <h2>📦 Material Registry</h2>
+                <p>Governed Master Data System - The Heart of Greonomy</p>
+            </div>
+
+            <div class="registry-container">
+                <div class="registry-main glass-card-accent">
+                    <div class="registry-header">
+                        <span class="registry-badge">CORE DATABASE</span>
+                        <div class="registry-stats">
+                            <div class="stat">
+                                <span class="stat-value">50K+</span>
+                                <span class="stat-label">Materials</span>
+                            </div>
+                            <div class="stat">
+                                <span class="stat-value">200+</span>
+                                <span class="stat-label">Classes</span>
+                            </div>
+                            <div class="stat">
+                                <span class="stat-value">99.9%</span>
+                                <span class="stat-label">Uptime</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="data-model">
+                        <h4>📋 Material Entity</h4>
+                        <div class="model-fields">
+                            <div class="field">
+                                <span class="field-name">material_id</span>
+                                <span class="field-type">UUID</span>
+                                <span class="field-badge primary">PK</span>
+                            </div>
+                            <div class="field">
+                                <span class="field-name">material_name</span>
+                                <span class="field-type">string</span>
+                                <span class="field-badge required">REQ</span>
+                            </div>
+                            <div class="field">
+                                <span class="field-name">material_class</span>
+                                <span class="field-type">enum</span>
+                                <span class="field-badge validated">VALIDATED</span>
+                            </div>
+                            <div class="field">
+                                <span class="field-name">status</span>
+                                <span class="field-type">Pending | Active | Deprecated</span>
+                            </div>
+                            <div class="field">
+                                <span class="field-name">green_score</span>
+                                <span class="field-type">0-100</span>
+                                <span class="field-badge calculated">CALC</span>
+                            </div>
+                            <div class="field">
+                                <span class="field-name">lca_data</span>
+                                <span class="field-type">JSON</span>
+                            </div>
+                            <div class="field">
+                                <span class="field-name">recyclability</span>
+                                <span class="field-type">A|B|C|D|E</span>
+                            </div>
+                            <div class="field">
+                                <span class="field-name">alternatives[]</span>
+                                <span class="field-type">UUID[]</span>
+                                <span class="field-badge relation">FK</span>
+                            </div>
+                            <div class="field">
+                                <span class="field-name">provenance</span>
+                                <span class="field-type">JSON</span>
+                            </div>
+                            <div class="field">
+                                <span class="field-name">embedding_vector</span>
+                                <span class="field-type">float[768]</span>
+                                <span class="field-badge ai">AI</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="registry-sidebar">
+                    <div class="sidebar-card glass-card">
+                        <h4>🏷️ MaterialClass</h4>
+                        <div class="mini-fields">
+                            <div class="mini-field">class_id (UUID)</div>
+                            <div class="mini-field">name</div>
+                            <div class="mini-field">parent_class_id</div>
+                            <div class="mini-field">ontology_mapping</div>
+                            <div class="mini-field">approved_by</div>
+                            <div class="mini-field">status</div>
+                        </div>
+                        <div class="sidebar-note">
+                            <span class="note-icon">🔒</span>
+                            Admin-Governed
+                        </div>
+                    </div>
+
+                    <div class="sidebar-card glass-card">
+                        <h4>📝 AuditLog</h4>
+                        <div class="mini-fields">
+                            <div class="mini-field">event_id (UUID)</div>
+                            <div class="mini-field">entity_type</div>
+                            <div class="mini-field">action</div>
+                            <div class="mini-field">before_state</div>
+                            <div class="mini-field">after_state</div>
+                            <div class="mini-field">reason</div>
+                            <div class="mini-field">user_id</div>
+                            <div class="mini-field">timestamp</div>
+                        </div>
+                        <div class="sidebar-note">
+                            <span class="note-icon">🔐</span>
+                            Immutable / Append-Only
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="flow-connector">
+                <div class="connector-line"></div>
+                <div class="connector-arrow">▼</div>
+            </div>
+        </section>
+
+        <!-- Section 4: Sustainability Intelligence Hub -->
+        <section class="architecture-section" id="intelligence-hub">
+            <div class="section-header">
+                <div class="section-number">04</div>
+                <h2>🌍 Sustainability Intelligence Hub</h2>
+                <p>Where the magic happens - AI-powered analysis and recommendations</p>
+            </div>
+
+            <div class="intelligence-grid">
+                <!-- Row 1 -->
+                <div class="intel-card" data-color="green">
+                    <div class="intel-icon">📊</div>
+                    <h4>LCA Engine</h4>
+                    <ul class="intel-features">
+                        <li>eILCD/GLAD datasets</li>
+                        <li>Ecoinvent integration</li>
+                        <li>Open LCI compatibility</li>
+                        <li>Custom data import</li>
+                    </ul>
+                    <div class="intel-output">
+                        <span class="output-icon">→</span>
+                        <span>Impact Calculations</span>
+                    </div>
+                </div>
+
+                <div class="intel-card" data-color="blue">
+                    <div class="intel-icon">🎯</div>
+                    <h4>Impact Analyzer</h4>
+                    <ul class="intel-features">
+                        <li>CO₂e calculation</li>
+                        <li>Toxicity assessment</li>
+                        <li>Water usage tracking</li>
+                        <li>Energy consumption</li>
+                        <li>Waste generation</li>
+                        <li>Hotspot identification</li>
+                    </ul>
+                    <div class="intel-output">
+                        <span class="output-icon">→</span>
+                        <span>Environmental Profile</span>
+                    </div>
+                </div>
+
+                <div class="intel-card" data-color="purple">
+                    <div class="intel-icon">🔄</div>
+                    <h4>Alternatives Finder</h4>
+                    <ul class="intel-features">
+                        <li>Semantic material search</li>
+                        <li>Property matching</li>
+                        <li>Trade-off analysis</li>
+                        <li>Cost comparison</li>
+                    </ul>
+                    <div class="intel-output">
+                        <span class="output-icon">→</span>
+                        <span>Better Options</span>
+                    </div>
+                </div>
+
+                <!-- Row 2 -->
+                <div class="intel-card" data-color="teal">
+                    <div class="intel-icon">♻️</div>
+                    <h4>Circularity Engine</h4>
+                    <ul class="intel-features">
+                        <li>Recycling routes</li>
+                        <li>Reuse pathways</li>
+                        <li>Recovery options</li>
+                        <li>EoL handling</li>
+                    </ul>
+                    <div class="intel-output">
+                        <span class="output-icon">→</span>
+                        <span>Circular Strategies</span>
+                    </div>
+                </div>
+
+                <div class="intel-card" data-color="orange">
+                    <div class="intel-icon">🏭</div>
+                    <h4>Manufacturing Optimizer</h4>
+                    <ul class="intel-features">
+                        <li>Waste reduction tips</li>
+                        <li>Process optimization</li>
+                        <li>Material efficiency</li>
+                        <li>Energy savings</li>
+                    </ul>
+                    <div class="intel-output">
+                        <span class="output-icon">→</span>
+                        <span>Production Guidelines</span>
+                    </div>
+                </div>
+
+                <div class="intel-card" data-color="red">
+                    <div class="intel-icon">📜</div>
+                    <h4>Compliance Mapper</h4>
+                    <ul class="intel-features">
+                        <li>ISO 14040/14044</li>
+                        <li>EU Battery Regulation</li>
+                        <li>REACH</li>
+                        <li>RoHS</li>
+                        <li>EPD requirements</li>
+                    </ul>
+                    <div class="intel-output">
+                        <span class="output-icon">→</span>
+                        <span>Regulatory Status</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="flow-connector">
+                <div class="connector-line"></div>
+                <div class="connector-arrow">▼</div>
+            </div>
+        </section>
+
+        <!-- Section 5: What-If Simulation Engine -->
+        <section class="architecture-section" id="simulation">
+            <div class="section-header">
+                <div class="section-number">05</div>
+                <h2>🎮 What-If Simulation Engine</h2>
+                <p>Test changes before committing - See the impact instantly</p>
+            </div>
+
+            <div class="simulation-container glass-card-dark">
+                <div class="simulation-demo">
+                    <div class="demo-input">
+                        <div class="demo-label">SCENARIO</div>
+                        <div class="demo-text">"What if I replace NMC811 Cathode with LFP?"</div>
+                    </div>
+
+                    <div class="demo-comparison">
+                        <div class="comparison-card before">
+                            <div class="comparison-header">BEFORE</div>
+                            <div class="comparison-score">
+                                <span class="score-value">64</span>
+                                <span class="score-label">Green Score</span>
+                            </div>
+                            <div class="comparison-metrics">
+                                <div class="metric">
+                                    <span class="metric-label">CO₂</span>
+                                    <span class="metric-value">145 kg</span>
+                                </div>
+                                <div class="metric">
+                                    <span class="metric-label">Cost</span>
+                                    <span class="metric-value">$2,400</span>
+                                </div>
+                                <div class="metric">
+                                    <span class="metric-label">Recyclability</span>
+                                    <span class="metric-value grade-c">C</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="comparison-arrow">
+                            <div class="arrow-line"></div>
+                            <div class="arrow-icon">→</div>
+                        </div>
+
+                        <div class="comparison-card after">
+                            <div class="comparison-header">AFTER</div>
+                            <div class="comparison-score improved">
+                                <span class="score-value">82</span>
+                                <span class="score-label">Green Score</span>
+                                <span class="score-delta">+18</span>
+                            </div>
+                            <div class="comparison-metrics">
+                                <div class="metric improved">
+                                    <span class="metric-label">CO₂</span>
+                                    <span class="metric-value">98 kg</span>
+                                    <span class="metric-delta">-32%</span>
+                                </div>
+                                <div class="metric improved">
+                                    <span class="metric-label">Cost</span>
+                                    <span class="metric-value">$2,040</span>
+                                    <span class="metric-delta">-15%</span>
+                                </div>
+                                <div class="metric improved">
+                                    <span class="metric-label">Recyclability</span>
+                                    <span class="metric-value grade-a">A</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="demo-tradeoffs">
+                        <div class="tradeoff-header">⚠️ Trade-offs to Consider</div>
+                        <div class="tradeoff-list">
+                            <div class="tradeoff-item warning">
+                                <span class="tradeoff-icon">⚡</span>
+                                <span>Energy density: 260 → 180 Wh/kg (-31%)</span>
+                            </div>
+                            <div class="tradeoff-item warning">
+                                <span class="tradeoff-icon">⚖️</span>
+                                <span>Weight: +12% for same capacity</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="demo-actions">
+                        <button class="btn btn-primary">✅ Apply Change</button>
+                        <button class="btn btn-secondary">🔄 Try Another</button>
+                        <button class="btn btn-outline">❌ Cancel</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="flow-connector">
+                <div class="connector-line"></div>
+                <div class="connector-arrow">▼</div>
+            </div>
+        </section>
+
+        <!-- Section 6: Output & Insights Layer -->
+        <section class="architecture-section" id="output">
+            <div class="section-header">
+                <div class="section-number">06</div>
+                <h2>📊 Output & Insights Layer</h2>
+                <p>Beautiful, actionable results delivered to users</p>
+            </div>
+
+            <div class="output-showcase">
+                <!-- Green Score Dashboard -->
+                <div class="dashboard-preview glass-card">
+                    <div class="dashboard-header">
+                        <h4>🌱 GREEN SCORE DASHBOARD</h4>
+                    </div>
+                    <div class="dashboard-content">
+                        <div class="score-display">
+                            <div class="main-score">
+                                <svg class="score-ring" viewBox="0 0 100 100">
+                                    <circle class="ring-bg" cx="50" cy="50" r="45" />
+                                    <circle class="ring-progress" cx="50" cy="50" r="45"
+                                        style="stroke-dashoffset: 72;" />
+                                </svg>
+                                <div class="score-text">
+                                    <span class="score-number">78</span>
+                                    <span class="score-max">/100</span>
+                                </div>
+                            </div>
+                            <div class="score-trend">
+                                <span class="trend-icon">⬆️</span>
+                                <span class="trend-value">+12</span>
+                                <span class="trend-label">vs previous</span>
+                            </div>
+                        </div>
+                        <div class="score-breakdown">
+                            <div class="breakdown-item">
+                                <span class="breakdown-label">Carbon</span>
+                                <div class="breakdown-bar">
+                                    <div class="bar-fill" style="width: 68%;"></div>
+                                </div>
+                                <span class="breakdown-value">68</span>
+                            </div>
+                            <div class="breakdown-item">
+                                <span class="breakdown-label">Recyclability</span>
+                                <div class="breakdown-bar">
+                                    <div class="bar-fill" style="width: 92%;"></div>
+                                </div>
+                                <span class="breakdown-value">92</span>
+                            </div>
+                            <div class="breakdown-item">
+                                <span class="breakdown-label">Toxicity</span>
+                                <div class="breakdown-bar">
+                                    <div class="bar-fill" style="width: 88%;"></div>
+                                </div>
+                                <span class="breakdown-value">88</span>
+                            </div>
+                            <div class="breakdown-item">
+                                <span class="breakdown-label">Efficiency</span>
+                                <div class="breakdown-bar">
+                                    <div class="bar-fill" style="width: 62%;"></div>
+                                </div>
+                                <span class="breakdown-value">62</span>
+                            </div>
+                            <div class="breakdown-item">
+                                <span class="breakdown-label">Circularity</span>
+                                <div class="breakdown-bar">
+                                    <div class="bar-fill" style="width: 75%;"></div>
+                                </div>
+                                <span class="breakdown-value">75</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Output Types Grid -->
+                <div class="output-types-grid">
+                    <div class="output-type-card">
+                        <div class="type-icon">🗺️</div>
+                        <h5>Hotspot Map</h5>
+                        <p>Visual treemap of impact distribution</p>
+                    </div>
+                    <div class="output-type-card">
+                        <div class="type-icon">💡</div>
+                        <h5>AI Recommendations</h5>
+                        <p>Prioritized improvement actions</p>
+                    </div>
+                    <div class="output-type-card">
+                        <div class="type-icon">✅</div>
+                        <h5>Action Items</h5>
+                        <p>Actionable todo list</p>
+                    </div>
+                    <div class="output-type-card">
+                        <div class="type-icon">📄</div>
+                        <h5>PDF Report</h5>
+                        <p>ISO-compliant documentation</p>
+                    </div>
+                    <div class="output-type-card">
+                        <div class="type-icon">{ }</div>
+                        <h5>JSON/API</h5>
+                        <p>Machine-readable export</p>
+                    </div>
+                    <div class="output-type-card">
+                        <div class="type-icon">🔗</div>
+                        <h5>PLM Integration</h5>
+                        <p>Direct ERP/PLM sync</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="flow-connector">
+                <div class="connector-line"></div>
+                <div class="connector-arrow">▼</div>
+            </div>
+        </section>
+
+        <!-- Section 7: Governance & Admin Layer -->
+        <section class="architecture-section" id="governance">
+            <div class="section-header">
+                <div class="section-number">07</div>
+                <h2>🔐 Governance & Admin Layer</h2>
+                <p>Enterprise-grade security and compliance</p>
+            </div>
+
+            <div class="governance-grid">
+                <div class="governance-card">
+                    <div class="gov-icon">👥</div>
+                    <h4>Role-Based Access</h4>
+                    <div class="role-list">
+                        <div class="role-item">
+                            <span class="role-dot reader"></span>
+                            <span>Reader</span>
+                        </div>
+                        <div class="role-item">
+                            <span class="role-dot editor"></span>
+                            <span>Editor</span>
+                        </div>
+                        <div class="role-item">
+                            <span class="role-dot approver"></span>
+                            <span>Approver</span>
+                        </div>
+                        <div class="role-item">
+                            <span class="role-dot admin"></span>
+                            <span>Admin</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="governance-card">
+                    <div class="gov-icon">📋</div>
+                    <h4>Approval Workflows</h4>
+                    <div class="workflow-steps">
+                        <div class="workflow-step">
+                            <span class="step-num">1</span>
+                            <span>Propose Material/Class</span>
+                        </div>
+                        <div class="workflow-arrow">→</div>
+                        <div class="workflow-step">
+                            <span class="step-num">2</span>
+                            <span>Admin Review</span>
+                        </div>
+                        <div class="workflow-arrow">→</div>
+                        <div class="workflow-step">
+                            <span class="step-num">3</span>
+                            <span>Approve/Reject</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="governance-card">
+                    <div class="gov-icon">📜</div>
+                    <h4>Full Audit Trail</h4>
+                    <div class="audit-sample">
+                        <div class="audit-entry">
+                            <span class="audit-time">10:45:32</span>
+                            <span class="audit-action">CREATE</span>
+                            <span class="audit-entity">Material XYZ</span>
+                        </div>
+                        <div class="audit-entry">
+                            <span class="audit-time">10:46:18</span>
+                            <span class="audit-action">UPDATE</span>
+                            <span class="audit-entity">Class Approved</span>
+                        </div>
+                        <div class="audit-entry">
+                            <span class="audit-time">10:47:05</span>
+                            <span class="audit-action">APPROVE</span>
+                            <span class="audit-entity">by Admin</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="governance-card">
+                    <div class="gov-icon">🏢</div>
+                    <h4>Multi-Tenant Support</h4>
+                    <p class="gov-description">Isolated organization data with shared registry access</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 8: Tech Stack -->
+        <section class="architecture-section" id="tech-stack">
+            <div class="section-header">
+                <div class="section-number">08</div>
+                <h2>🛠️ Technology Stack</h2>
+                <p>Cost-effective, scalable, and future-proof</p>
+            </div>
+
+            <div class="tech-stack-container">
+                <div class="stack-column">
+                    <div class="stack-header frontend">FRONTEND</div>
+                    <div class="tech-items">
+                        <div class="tech-item">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg"
+                                alt="Next.js" class="tech-logo">
+                            <span>Next.js 14</span>
+                        </div>
+                        <div class="tech-item">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg"
+                                alt="React" class="tech-logo">
+                            <span>React + TypeScript</span>
+                        </div>
+                        <div class="tech-item">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original.svg"
+                                alt="Tailwind" class="tech-logo">
+                            <span>Tailwind CSS</span>
+                        </div>
+                        <div class="tech-item">
+                            <span class="tech-icon">✨</span>
+                            <span>Framer Motion</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="stack-column">
+                    <div class="stack-header backend">BACKEND</div>
+                    <div class="tech-items">
+                        <div class="tech-item">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fastapi/fastapi-original.svg"
+                                alt="FastAPI" class="tech-logo">
+                            <span>FastAPI</span>
+                        </div>
+                        <div class="tech-item">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg"
+                                alt="Python" class="tech-logo">
+                            <span>Python 3.11+</span>
+                        </div>
+                        <div class="tech-item">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg"
+                                alt="PostgreSQL" class="tech-logo">
+                            <span>PostgreSQL + pgvector</span>
+                        </div>
+                        <div class="tech-item">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/redis/redis-original.svg"
+                                alt="Redis" class="tech-logo">
+                            <span>Celery + Redis</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="stack-column">
+                    <div class="stack-header ai">AI / ML</div>
+                    <div class="tech-items">
+                        <div class="tech-item">
+                            <span class="tech-icon">🤖</span>
+                            <span>Sentence-BERT</span>
+                        </div>
+                        <div class="tech-item">
+                            <span class="tech-icon">🧠</span>
+                            <span>OpenAI / Claude API</span>
+                        </div>
+                        <div class="tech-item">
+                            <span class="tech-icon">📐</span>
+                            <span>FreeCAD / pythonOCC</span>
+                        </div>
+                        <div class="tech-item">
+                            <span class="tech-icon">🔍</span>
+                            <span>Custom ML Models</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="stack-column">
+                    <div class="stack-header infra">INFRASTRUCTURE</div>
+                    <div class="tech-items">
+                        <div class="tech-item">
+                            <span class="tech-icon">▲</span>
+                            <span>Vercel (Frontend)</span>
+                        </div>
+                        <div class="tech-item">
+                            <span class="tech-icon">🚂</span>
+                            <span>Railway / Render</span>
+                        </div>
+                        <div class="tech-item">
+                            <span class="tech-icon">⚡</span>
+                            <span>Supabase (DB + Auth)</span>
+                        </div>
+                        <div class="tech-item">
+                            <span class="tech-icon">☁️</span>
+                            <span>Cloudflare R2</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="cost-estimate">
+                <div class="cost-header">💰 Estimated Monthly Costs</div>
+                <div class="cost-tiers">
+                    <div class="cost-tier">
+                        <div class="tier-name">MVP</div>
+                        <div class="tier-users">0-1K users</div>
+                        <div class="tier-price">$50-100</div>
+                    </div>
+                    <div class="cost-tier">
+                        <div class="tier-name">Growth</div>
+                        <div class="tier-users">1K-10K users</div>
+                        <div class="tier-price">$300-500</div>
+                    </div>
+                    <div class="cost-tier">
+                        <div class="tier-name">Scale</div>
+                        <div class="tier-users">10K+ users</div>
+                        <div class="tier-price">$1,000+</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- API Reference -->
+        <section class="architecture-section" id="api">
+            <div class="section-header">
+                <div class="section-number">09</div>
+                <h2>🔌 API Reference</h2>
+                <p>RESTful API-first design with OpenAPI specification</p>
+            </div>
+
+            <div class="api-container">
+                <div class="api-endpoint">
+                    <div class="endpoint-method post">POST</div>
+                    <div class="endpoint-path">/api/v1/materials</div>
+                    <div class="endpoint-desc">Create new material (FR-1)</div>
+                </div>
+                <div class="api-endpoint">
+                    <div class="endpoint-method get">GET</div>
+                    <div class="endpoint-path">/api/v1/materials/{id}</div>
+                    <div class="endpoint-desc">Get material details</div>
+                </div>
+                <div class="api-endpoint">
+                    <div class="endpoint-method patch">PATCH</div>
+                    <div class="endpoint-path">/api/v1/materials/{id}</div>
+                    <div class="endpoint-desc">Update/deprecate material (FR-2)</div>
+                </div>
+                <div class="api-endpoint">
+                    <div class="endpoint-method post">POST</div>
+                    <div class="endpoint-path">/api/v1/ingest/upload</div>
+                    <div class="endpoint-desc">Upload CAD file for analysis</div>
+                </div>
+                <div class="api-endpoint">
+                    <div class="endpoint-method post">POST</div>
+                    <div class="endpoint-path">/api/v1/analysis</div>
+                    <div class="endpoint-desc">Run LCA analysis</div>
+                </div>
+                <div class="api-endpoint">
+                    <div class="endpoint-method post">POST</div>
+                    <div class="endpoint-path">/api/v1/simulate</div>
+                    <div class="endpoint-desc">What-if simulation</div>
+                </div>
+                <div class="api-endpoint">
+                    <div class="endpoint-method get">GET</div>
+                    <div class="endpoint-path">/api/v1/admin/pending</div>
+                    <div class="endpoint-desc">Get pending approvals (FR-3)</div>
+                </div>
+                <div class="api-endpoint">
+                    <div class="endpoint-method post">POST</div>
+                    <div class="endpoint-path">/api/v1/admin/approve/{id}</div>
+                    <div class="endpoint-desc">Approve material/class (FR-3)</div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-brand">
+                <span class="footer-logo">🌿</span>
+                <span class="footer-name">GREONOMY</span>
+            </div>
+            <div class="footer-tagline">
+                Digital Sustainability Twin Architecture
+            </div>
+            <div class="footer-meta">
+                <span>Designed for sustainable manufacturing</span>
+                <span>•</span>
+                <span>API-First</span>
+                <span>•</span>
+                <span>AI-Powered</span>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script src="sections-loader.js"></script>
+</body>
+
+</html>

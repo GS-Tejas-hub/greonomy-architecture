@@ -1,0 +1,444 @@
+<!-- Implementation Roadmap Section -->
+<section class="architecture-section" id="implementation">
+    <div class="section-header">
+        <div class="section-number">13</div>
+        <h2>🚀 How We Achieve This</h2>
+        <p>Implementation Roadmap for the Material Registry</p>
+    </div>
+
+    <!-- Phase Timeline -->
+    <div class="implementation-timeline">
+
+        <!-- Phase 1 -->
+        <div class="phase-card" data-phase="1">
+            <div class="phase-header">
+                <div class="phase-number">Phase 1</div>
+                <div class="phase-duration">Weeks 1-4</div>
+            </div>
+            <h3 class="phase-title">🏗️ Foundation & Core Registry</h3>
+            <div class="phase-content">
+                <div class="phase-goals">
+                    <h4>Goals</h4>
+                    <ul>
+                        <li>Set up core infrastructure</li>
+                        <li>Build Material Registry API</li>
+                        <li>Implement RBAC & governance</li>
+                    </ul>
+                </div>
+                <div class="phase-deliverables">
+                    <h4>Deliverables</h4>
+                    <div class="deliverable-list">
+                        <div class="deliverable done">
+                            <span class="del-icon">✓</span>
+                            <span>PostgreSQL + pgvector setup</span>
+                        </div>
+                        <div class="deliverable done">
+                            <span class="del-icon">✓</span>
+                            <span>FastAPI backend scaffold</span>
+                        </div>
+                        <div class="deliverable done">
+                            <span class="del-icon">✓</span>
+                            <span>Material CRUD endpoints</span>
+                        </div>
+                        <div class="deliverable done">
+                            <span class="del-icon">✓</span>
+                            <span>MaterialClass enum system</span>
+                        </div>
+                        <div class="deliverable done">
+                            <span class="del-icon">✓</span>
+                            <span>Admin approval workflow</span>
+                        </div>
+                        <div class="deliverable done">
+                            <span class="del-icon">✓</span>
+                            <span>Audit logging system</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="phase-tech">
+                    <h4>Tech Stack</h4>
+                    <div class="tech-badges">
+                        <span class="tech-badge">FastAPI</span>
+                        <span class="tech-badge">PostgreSQL</span>
+                        <span class="tech-badge">SQLAlchemy</span>
+                        <span class="tech-badge">Alembic</span>
+                        <span class="tech-badge">Pydantic</span>
+                    </div>
+                </div>
+            </div>
+            <div class="phase-api-preview">
+                <h4>API Endpoints Delivered</h4>
+                <div class="mini-endpoints">
+                    <code>POST /api/v1/materials</code>
+                    <code>GET /api/v1/materials/{id}</code>
+                    <code>PATCH /api/v1/materials/{id}</code>
+                    <code>GET /api/v1/admin/pending</code>
+                    <code>POST /api/v1/admin/approve/{id}</code>
+                </div>
+            </div>
+        </div>
+
+        <!-- Phase 2 -->
+        <div class="phase-card" data-phase="2">
+            <div class="phase-header">
+                <div class="phase-number">Phase 2</div>
+                <div class="phase-duration">Weeks 5-8</div>
+            </div>
+            <h3 class="phase-title">🧠 AI Intake & NLP Layer</h3>
+            <div class="phase-content">
+                <div class="phase-goals">
+                    <h4>Goals</h4>
+                    <ul>
+                        <li>CAD file parsing (STEP/IGES)</li>
+                        <li>Semantic material matching</li>
+                        <li>Natural language query support</li>
+                    </ul>
+                </div>
+                <div class="phase-deliverables">
+                    <h4>Deliverables</h4>
+                    <div class="deliverable-list">
+                        <div class="deliverable">
+                            <span class="del-icon">○</span>
+                            <span>FreeCAD/pythonOCC integration</span>
+                        </div>
+                        <div class="deliverable">
+                            <span class="del-icon">○</span>
+                            <span>BOM extraction from CAD</span>
+                        </div>
+                        <div class="deliverable">
+                            <span class="del-icon">○</span>
+                            <span>Sentence-BERT embeddings</span>
+                        </div>
+                        <div class="deliverable">
+                            <span class="del-icon">○</span>
+                            <span>Cosine similarity matching</span>
+                        </div>
+                        <div class="deliverable">
+                            <span class="del-icon">○</span>
+                            <span>Confidence scoring system</span>
+                        </div>
+                        <div class="deliverable">
+                            <span class="del-icon">○</span>
+                            <span>Uncertainty resolver queue</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="phase-tech">
+                    <h4>Tech Stack</h4>
+                    <div class="tech-badges">
+                        <span class="tech-badge">pythonOCC</span>
+                        <span class="tech-badge">FreeCAD</span>
+                        <span class="tech-badge">Sentence-BERT</span>
+                        <span class="tech-badge">pgvector</span>
+                        <span class="tech-badge">Celery</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Phase 3 -->
+        <div class="phase-card" data-phase="3">
+            <div class="phase-header">
+                <div class="phase-number">Phase 3</div>
+                <div class="phase-duration">Weeks 9-12</div>
+            </div>
+            <h3 class="phase-title">🌍 LCA & Intelligence Hub</h3>
+            <div class="phase-content">
+                <div class="phase-goals">
+                    <h4>Goals</h4>
+                    <ul>
+                        <li>Integrate LCA databases</li>
+                        <li>Build impact calculators</li>
+                        <li>Create Green Score algorithm</li>
+                    </ul>
+                </div>
+                <div class="phase-deliverables">
+                    <h4>Deliverables</h4>
+                    <div class="deliverable-list">
+                        <div class="deliverable">
+                            <span class="del-icon">○</span>
+                            <span>eILCD/GLAD data import</span>
+                        </div>
+                        <div class="deliverable">
+                            <span class="del-icon">○</span>
+                            <span>CO₂e calculation engine</span>
+                        </div>
+                        <div class="deliverable">
+                            <span class="del-icon">○</span>
+                            <span>Green Score formula (0-100)</span>
+                        </div>
+                        <div class="deliverable">
+                            <span class="del-icon">○</span>
+                            <span>Alternatives finder (semantic)</span>
+                        </div>
+                        <div class="deliverable">
+                            <span class="del-icon">○</span>
+                            <span>Compliance checker</span>
+                        </div>
+                        <div class="deliverable">
+                            <span class="del-icon">○</span>
+                            <span>Hotspot identification</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="phase-tech">
+                    <h4>Tech Stack</h4>
+                    <div class="tech-badges">
+                        <span class="tech-badge">eILCD</span>
+                        <span class="tech-badge">Ecoinvent</span>
+                        <span class="tech-badge">OpenLCA</span>
+                        <span class="tech-badge">NumPy</span>
+                        <span class="tech-badge">Pandas</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Phase 4 -->
+        <div class="phase-card" data-phase="4">
+            <div class="phase-header">
+                <div class="phase-number">Phase 4</div>
+                <div class="phase-duration">Weeks 13-16</div>
+            </div>
+            <h3 class="phase-title">🎨 Frontend & User Experience</h3>
+            <div class="phase-content">
+                <div class="phase-goals">
+                    <h4>Goals</h4>
+                    <ul>
+                        <li>Build React frontend</li>
+                        <li>What-If simulation UI</li>
+                        <li>Dashboard & reports</li>
+                    </ul>
+                </div>
+                <div class="phase-deliverables">
+                    <h4>Deliverables</h4>
+                    <div class="deliverable-list">
+                        <div class="deliverable">
+                            <span class="del-icon">○</span>
+                            <span>Next.js app scaffold</span>
+                        </div>
+                        <div class="deliverable">
+                            <span class="del-icon">○</span>
+                            <span>CAD upload component</span>
+                        </div>
+                        <div class="deliverable">
+                            <span class="del-icon">○</span>
+                            <span>Green Score dashboard</span>
+                        </div>
+                        <div class="deliverable">
+                            <span class="del-icon">○</span>
+                            <span>What-If simulator</span>
+                        </div>
+                        <div class="deliverable">
+                            <span class="del-icon">○</span>
+                            <span>Material detail views</span>
+                        </div>
+                        <div class="deliverable">
+                            <span class="del-icon">○</span>
+                            <span>PDF report generator</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="phase-tech">
+                    <h4>Tech Stack</h4>
+                    <div class="tech-badges">
+                        <span class="tech-badge">Next.js 14</span>
+                        <span class="tech-badge">React</span>
+                        <span class="tech-badge">TypeScript</span>
+                        <span class="tech-badge">Tailwind</span>
+                        <span class="tech-badge">Recharts</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Architecture Decision Records -->
+    <div class="adr-section glass-card-dark">
+        <h3>📋 Key Architecture Decisions</h3>
+        <div class="adr-grid">
+            <div class="adr-card">
+                <div class="adr-header">ADR-001</div>
+                <h4>Why PostgreSQL + pgvector?</h4>
+                <p class="adr-decision">Single database for both relational data AND vector embeddings. No need for
+                    separate vector DB like Pinecone.</p>
+                <div class="adr-pros">
+                    <span class="pro">✓ Simplicity</span>
+                    <span class="pro">✓ Cost-effective</span>
+                    <span class="pro">✓ ACID compliance</span>
+                </div>
+            </div>
+            <div class="adr-card">
+                <div class="adr-header">ADR-002</div>
+                <h4>Why Sentence-BERT over OpenAI?</h4>
+                <p class="adr-decision">Local embeddings = no API costs, faster inference, data stays private. Fine-tune
+                    on materials domain.</p>
+                <div class="adr-pros">
+                    <span class="pro">✓ No API costs</span>
+                    <span class="pro">✓ Data privacy</span>
+                    <span class="pro">✓ Domain tuning</span>
+                </div>
+            </div>
+            <div class="adr-card">
+                <div class="adr-header">ADR-003</div>
+                <h4>Why FastAPI over Django?</h4>
+                <p class="adr-decision">Async support, auto OpenAPI docs, Pydantic validation, better for ML workloads
+                    and modern API design.</p>
+                <div class="adr-pros">
+                    <span class="pro">✓ Async native</span>
+                    <span class="pro">✓ Auto docs</span>
+                    <span class="pro">✓ Type safety</span>
+                </div>
+            </div>
+            <div class="adr-card">
+                <div class="adr-header">ADR-004</div>
+                <h4>Why Admin-Governed Classes?</h4>
+                <p class="adr-decision">Prevent material class explosion. Maintain data quality. Align with PLM best
+                    practices like OpenBOM.</p>
+                <div class="adr-pros">
+                    <span class="pro">✓ Data quality</span>
+                    <span class="pro">✓ Consistency</span>
+                    <span class="pro">✓ Auditability</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Implementation Diagram -->
+    <div class="impl-diagram glass-card">
+        <h3>🔧 Technical Implementation Flow</h3>
+        <div class="impl-flow">
+            <div class="impl-step">
+                <div class="impl-icon">📥</div>
+                <div class="impl-label">Input</div>
+                <div class="impl-detail">CAD/Code/NLP</div>
+            </div>
+            <div class="impl-arrow">→</div>
+            <div class="impl-step">
+                <div class="impl-icon">🔄</div>
+                <div class="impl-label">Parse</div>
+                <div class="impl-detail">Extract BOM</div>
+            </div>
+            <div class="impl-arrow">→</div>
+            <div class="impl-step">
+                <div class="impl-icon">🧮</div>
+                <div class="impl-label">Embed</div>
+                <div class="impl-detail">SBERT vectors</div>
+            </div>
+            <div class="impl-arrow">→</div>
+            <div class="impl-step">
+                <div class="impl-icon">🎯</div>
+                <div class="impl-label">Match</div>
+                <div class="impl-detail">Cosine similarity</div>
+            </div>
+            <div class="impl-arrow">→</div>
+            <div class="impl-step">
+                <div class="impl-icon">📦</div>
+                <div class="impl-label">Registry</div>
+                <div class="impl-detail">Link materials</div>
+            </div>
+            <div class="impl-arrow">→</div>
+            <div class="impl-step">
+                <div class="impl-icon">📊</div>
+                <div class="impl-label">Analyze</div>
+                <div class="impl-detail">LCA + Score</div>
+            </div>
+            <div class="impl-arrow">→</div>
+            <div class="impl-step">
+                <div class="impl-icon">💡</div>
+                <div class="impl-label">Output</div>
+                <div class="impl-detail">Insights</div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Database Schema Preview -->
+    <div class="schema-preview glass-card-dark">
+        <h3>🗄️ Core Database Schema</h3>
+        <div class="schema-tables">
+            <div class="schema-table">
+                <div class="table-name">materials</div>
+                <div class="table-columns">
+                    <code>id UUID PK</code>
+                    <code>name VARCHAR NOT NULL</code>
+                    <code>class_id UUID FK</code>
+                    <code>status ENUM</code>
+                    <code>green_score INT</code>
+                    <code>lca_data JSONB</code>
+                    <code>embedding VECTOR(768)</code>
+                    <code>created_by UUID FK</code>
+                    <code>created_at TIMESTAMP</code>
+                </div>
+            </div>
+            <div class="schema-relation">1:N</div>
+            <div class="schema-table">
+                <div class="table-name">material_classes</div>
+                <div class="table-columns">
+                    <code>id UUID PK</code>
+                    <code>name VARCHAR UNIQUE</code>
+                    <code>parent_id UUID FK</code>
+                    <code>status ENUM</code>
+                    <code>approved_by UUID FK</code>
+                </div>
+            </div>
+            <div class="schema-relation">1:N</div>
+            <div class="schema-table">
+                <div class="table-name">audit_logs</div>
+                <div class="table-columns">
+                    <code>id UUID PK</code>
+                    <code>entity_type VARCHAR</code>
+                    <code>entity_id UUID</code>
+                    <code>action ENUM</code>
+                    <code>before JSONB</code>
+                    <code>after JSONB</code>
+                    <code>user_id UUID FK</code>
+                    <code>timestamp TIMESTAMP</code>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Success Metrics -->
+    <div class="success-metrics glass-card-accent">
+        <h3>📈 Success Metrics</h3>
+        <div class="metrics-grid">
+            <div class="metric-card">
+                <div class="metric-value">&lt;100ms</div>
+                <div class="metric-label">API Response Time</div>
+            </div>
+            <div class="metric-card">
+                <div class="metric-value">95%+</div>
+                <div class="metric-label">Material Match Accuracy</div>
+            </div>
+            <div class="metric-card">
+                <div class="metric-value">50K+</div>
+                <div class="metric-label">Materials in Registry</div>
+            </div>
+            <div class="metric-card">
+                <div class="metric-value">99.9%</div>
+                <div class="metric-label">System Uptime</div>
+            </div>
+            <div class="metric-card">
+                <div class="metric-value">&lt;5s</div>
+                <div class="metric-label">CAD Parse Time</div>
+            </div>
+            <div class="metric-card">
+                <div class="metric-value">100%</div>
+                <div class="metric-label">Audit Coverage</div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Call to Action -->
+    <div class="cta-section">
+        <div class="cta-content glass-card">
+            <h3>🌱 Ready to Build Sustainable Products?</h3>
+            <p>The Material Registry is the foundation for AI-powered sustainability intelligence. Let's make
+                manufacturing greener, smarter, and more efficient.</p>
+            <div class="cta-buttons">
+                <button class="btn btn-primary btn-large">🚀 Start Building</button>
+                <button class="btn btn-secondary btn-large">📄 View API Docs</button>
+                <button class="btn btn-outline btn-large">💬 Contact Team</button>
+            </div>
+        </div>
+    </div>
+</section>

@@ -1,0 +1,376 @@
+/* =====================================================
+   GREONOMY ARCHITECTURE - SECTION 7, 8, 9 COMPONENTS
+   ===================================================== */
+
+/* ==================== SECTION 7: GOVERNANCE ==================== */
+.governance-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 25px;
+}
+
+.governance-card {
+    background: var(--bg-glass);
+    border: 1px solid var(--border-primary);
+    border-radius: 20px;
+    padding: 30px;
+    transition: all var(--transition-normal);
+}
+
+.governance-card:hover {
+    border-color: var(--accent-purple);
+    box-shadow: 0 0 40px rgba(139, 92, 246, 0.2);
+}
+
+.gov-icon {
+    font-size: 40px;
+    margin-bottom: 15px;
+}
+
+.governance-card h4 {
+    font-size: 18px;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+.gov-description {
+    font-size: 14px;
+    color: var(--text-secondary);
+}
+
+/* Role List */
+.role-list {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.role-item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 10px 15px;
+    background: rgba(0, 0, 0, 0.3);
+    border-radius: 10px;
+    font-size: 14px;
+}
+
+.role-dot {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+}
+
+.role-dot.reader {
+    background: var(--accent-blue);
+}
+
+.role-dot.editor {
+    background: var(--primary-green);
+}
+
+.role-dot.approver {
+    background: var(--accent-yellow);
+}
+
+.role-dot.admin {
+    background: var(--accent-red);
+}
+
+/* Workflow Steps */
+.workflow-steps {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.workflow-step {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 10px 15px;
+    background: rgba(16, 185, 129, 0.1);
+    border: 1px solid rgba(16, 185, 129, 0.3);
+    border-radius: 10px;
+    font-size: 13px;
+}
+
+.step-num {
+    width: 24px;
+    height: 24px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--primary-green);
+    color: white;
+    border-radius: 50%;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.workflow-arrow {
+    color: var(--primary-green);
+    font-size: 18px;
+}
+
+/* Audit Sample */
+.audit-sample {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.audit-entry {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 10px 15px;
+    background: rgba(0, 0, 0, 0.3);
+    border-radius: 8px;
+    font-family: var(--font-mono);
+    font-size: 12px;
+}
+
+.audit-time {
+    color: var(--text-muted);
+}
+
+.audit-action {
+    padding: 3px 8px;
+    background: rgba(16, 185, 129, 0.2);
+    color: var(--primary-green);
+    border-radius: 4px;
+    font-weight: 600;
+}
+
+.audit-entity {
+    color: var(--text-secondary);
+}
+
+/* ==================== SECTION 8: TECH STACK ==================== */
+.tech-stack-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 25px;
+    margin-bottom: 40px;
+}
+
+.stack-column {
+    background: var(--bg-glass);
+    border: 1px solid var(--border-primary);
+    border-radius: 20px;
+    overflow: hidden;
+    transition: all var(--transition-normal);
+}
+
+.stack-column:hover {
+    transform: translateY(-5px);
+    box-shadow: var(--shadow-card);
+}
+
+.stack-header {
+    padding: 20px;
+    text-align: center;
+    font-family: var(--font-mono);
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    color: white;
+}
+
+.stack-header.frontend {
+    background: linear-gradient(135deg, var(--accent-blue), var(--accent-purple));
+}
+
+.stack-header.backend {
+    background: linear-gradient(135deg, var(--primary-green), var(--accent-teal));
+}
+
+.stack-header.ai {
+    background: linear-gradient(135deg, var(--accent-pink), var(--accent-orange));
+}
+
+.stack-header.infra {
+    background: linear-gradient(135deg, var(--accent-yellow), var(--accent-red));
+}
+
+.tech-items {
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.tech-item {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 12px 15px;
+    background: rgba(0, 0, 0, 0.3);
+    border-radius: 10px;
+    font-size: 14px;
+    transition: all var(--transition-fast);
+}
+
+.tech-item:hover {
+    background: rgba(0, 0, 0, 0.5);
+    transform: translateX(5px);
+}
+
+.tech-logo {
+    width: 28px;
+    height: 28px;
+    object-fit: contain;
+    filter: brightness(1.2);
+}
+
+.tech-icon {
+    font-size: 24px;
+    width: 28px;
+    text-align: center;
+}
+
+/* Cost Estimate */
+.cost-estimate {
+    background: var(--bg-glass);
+    border: 1px solid var(--border-primary);
+    border-radius: 20px;
+    padding: 30px;
+}
+
+.cost-header {
+    font-size: 18px;
+    font-weight: 700;
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.cost-tiers {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+}
+
+.cost-tier {
+    text-align: center;
+    padding: 25px;
+    background: rgba(0, 0, 0, 0.3);
+    border-radius: 16px;
+    border: 1px solid var(--border-primary);
+    transition: all var(--transition-normal);
+}
+
+.cost-tier:hover {
+    border-color: var(--primary-green);
+    transform: scale(1.05);
+}
+
+.cost-tier:nth-child(2) {
+    border-color: var(--primary-green);
+    background: rgba(16, 185, 129, 0.1);
+}
+
+.tier-name {
+    font-size: 16px;
+    font-weight: 700;
+    color: var(--primary-green);
+    margin-bottom: 8px;
+}
+
+.tier-users {
+    font-size: 13px;
+    color: var(--text-muted);
+    margin-bottom: 15px;
+}
+
+.tier-price {
+    font-size: 28px;
+    font-weight: 900;
+    color: var(--text-primary);
+}
+
+/* ==================== SECTION 9: API REFERENCE ==================== */
+.api-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+    gap: 15px;
+}
+
+.api-endpoint {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 18px 20px;
+    background: var(--bg-glass);
+    border: 1px solid var(--border-primary);
+    border-radius: 12px;
+    transition: all var(--transition-normal);
+}
+
+.api-endpoint:hover {
+    border-color: var(--primary-green);
+    transform: translateX(5px);
+}
+
+.endpoint-method {
+    padding: 6px 12px;
+    border-radius: 6px;
+    font-family: var(--font-mono);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    min-width: 60px;
+    text-align: center;
+}
+
+.endpoint-method.get {
+    background: rgba(59, 130, 246, 0.2);
+    color: var(--accent-blue);
+}
+
+.endpoint-method.post {
+    background: rgba(16, 185, 129, 0.2);
+    color: var(--primary-green);
+}
+
+.endpoint-method.patch {
+    background: rgba(245, 158, 11, 0.2);
+    color: var(--accent-yellow);
+}
+
+.endpoint-method.delete {
+    background: rgba(239, 68, 68, 0.2);
+    color: var(--accent-red);
+}
+
+.endpoint-path {
+    font-family: var(--font-mono);
+    font-size: 13px;
+    color: var(--text-primary);
+    flex: 1;
+}
+
+.endpoint-desc {
+    font-size: 12px;
+    color: var(--text-muted);
+    max-width: 200px;
+}
+
+@media (max-width: 768px) {
+    .api-container {
+        grid-template-columns: 1fr;
+    }
+
+    .api-endpoint {
+        flex-wrap: wrap;
+    }
+
+    .endpoint-desc {
+        width: 100%;
+        max-width: none;
+        margin-top: 10px;
+        padding-top: 10px;
+        border-top: 1px solid var(--border-primary);
+    }
+}

@@ -1,0 +1,203 @@
+<!-- Sample Material Detail View -->
+<section class="architecture-section" id="material-detail">
+    <div class="section-header">
+        <div class="section-number">12</div>
+        <h2>🔬 Sample Material Detail View</h2>
+        <p>What users see when they click on a material in the registry</p>
+    </div>
+
+    <div class="material-detail-card glass-card-dark">
+        <!-- Header -->
+        <div class="material-header">
+            <div class="material-title">
+                <h3>Aluminum 6061-T6</h3>
+                <span class="material-uuid">mat-7f3a-4b2c-9d1e-8c5f</span>
+            </div>
+            <div class="material-status active">
+                <span class="status-dot"></span>
+                Active
+            </div>
+        </div>
+
+        <!-- Breadcrumb -->
+        <div class="material-breadcrumb">
+            <span>Metal</span>
+            <span class="breadcrumb-sep">›</span>
+            <span>Non-Ferrous</span>
+            <span class="breadcrumb-sep">›</span>
+            <span>Aluminum Alloy</span>
+            <span class="breadcrumb-sep">›</span>
+            <span class="current">6061-T6</span>
+        </div>
+
+        <div class="material-body">
+            <!-- Left Column: Green Score -->
+            <div class="material-score-section">
+                <div class="big-score">
+                    <svg class="score-ring-large" viewBox="0 0 120 120">
+                        <circle class="ring-bg" cx="60" cy="60" r="54" />
+                        <circle class="ring-progress" cx="60" cy="60" r="54" style="stroke-dashoffset: 95;" />
+                    </svg>
+                    <div class="score-inner">
+                        <span class="score-num">72</span>
+                        <span class="score-label">Green Score</span>
+                    </div>
+                </div>
+
+                <div class="score-components">
+                    <div class="score-row">
+                        <span class="score-name">Carbon</span>
+                        <div class="score-bar">
+                            <div class="bar-fill" style="width: 68%;"></div>
+                        </div>
+                        <span class="score-val">68</span>
+                    </div>
+                    <div class="score-row">
+                        <span class="score-name">Recyclability</span>
+                        <div class="score-bar">
+                            <div class="bar-fill" style="width: 92%;"></div>
+                        </div>
+                        <span class="score-val">92</span>
+                    </div>
+                    <div class="score-row">
+                        <span class="score-name">Toxicity</span>
+                        <div class="score-bar">
+                            <div class="bar-fill" style="width: 88%;"></div>
+                        </div>
+                        <span class="score-val">88</span>
+                    </div>
+                    <div class="score-row">
+                        <span class="score-name">Water</span>
+                        <div class="score-bar">
+                            <div class="bar-fill" style="width: 62%;"></div>
+                        </div>
+                        <span class="score-val">62</span>
+                    </div>
+                    <div class="score-row">
+                        <span class="score-name">Energy</span>
+                        <div class="score-bar">
+                            <div class="bar-fill" style="width: 55%;"></div>
+                        </div>
+                        <span class="score-val">55</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Right Column: Details -->
+            <div class="material-details-section">
+                <!-- LCA Data -->
+                <div class="detail-block">
+                    <h4>📊 LCA Impact Data</h4>
+                    <div class="data-grid">
+                        <div class="data-item">
+                            <span class="data-label">CO₂e</span>
+                            <span class="data-value">8.2 <small>kg/kg</small></span>
+                        </div>
+                        <div class="data-item">
+                            <span class="data-label">Water</span>
+                            <span class="data-value">42 <small>L/kg</small></span>
+                        </div>
+                        <div class="data-item">
+                            <span class="data-label">Energy</span>
+                            <span class="data-value">165 <small>MJ/kg</small></span>
+                        </div>
+                        <div class="data-item">
+                            <span class="data-label">Waste</span>
+                            <span class="data-value">0.3 <small>kg/kg</small></span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Recyclability -->
+                <div class="detail-block">
+                    <h4>♻️ End-of-Life Options</h4>
+                    <div class="eol-options">
+                        <div class="eol-item">
+                            <span class="eol-icon">🔄</span>
+                            <div class="eol-info">
+                                <span class="eol-name">Mechanical Recycling</span>
+                                <span class="eol-rate">95% recovery</span>
+                            </div>
+                        </div>
+                        <div class="eol-item">
+                            <span class="eol-icon">🔥</span>
+                            <div class="eol-info">
+                                <span class="eol-name">Direct Remelting</span>
+                                <span class="eol-rate">90% efficiency</span>
+                            </div>
+                        </div>
+                        <div class="eol-item">
+                            <span class="eol-icon">⬇️</span>
+                            <div class="eol-info">
+                                <span class="eol-name">Downcycling</span>
+                                <span class="eol-rate">Secondary alloys</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Compliance -->
+                <div class="detail-block">
+                    <h4>📜 Compliance Status</h4>
+                    <div class="compliance-badges">
+                        <span class="compliance-badge pass">✓ ISO 14040</span>
+                        <span class="compliance-badge pass">✓ REACH</span>
+                        <span class="compliance-badge pass">✓ RoHS</span>
+                        <span class="compliance-badge pass">✓ EU Battery Reg</span>
+                    </div>
+                </div>
+
+                <!-- Alternatives -->
+                <div class="detail-block">
+                    <h4>🔄 Better Alternatives</h4>
+                    <div class="alternatives-list">
+                        <div class="alt-item recommended">
+                            <div class="alt-score">89</div>
+                            <div class="alt-info">
+                                <span class="alt-name">Recycled Aluminum 6061</span>
+                                <span class="alt-delta">+17 Green Score</span>
+                            </div>
+                            <button class="alt-btn">View</button>
+                        </div>
+                        <div class="alt-item">
+                            <div class="alt-score">78</div>
+                            <div class="alt-info">
+                                <span class="alt-name">Magnesium AZ91D</span>
+                                <span class="alt-delta">+6 Score, -33% weight</span>
+                            </div>
+                            <button class="alt-btn">View</button>
+                        </div>
+                        <div class="alt-item">
+                            <div class="alt-score">61</div>
+                            <div class="alt-info">
+                                <span class="alt-name">Carbon Fiber Composite</span>
+                                <span class="alt-delta">-11 Score, -50% weight</span>
+                            </div>
+                            <button class="alt-btn">View</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Provenance Footer -->
+        <div class="material-provenance">
+            <div class="prov-item">
+                <span class="prov-label">Source</span>
+                <span class="prov-value">Ecoinvent 3.9 + GaBi 2023</span>
+            </div>
+            <div class="prov-item">
+                <span class="prov-label">Quality</span>
+                <span class="prov-value grade-a">A-Grade (Primary Data)</span>
+            </div>
+            <div class="prov-item">
+                <span class="prov-label">Updated</span>
+                <span class="prov-value">2024-01-15</span>
+            </div>
+            <div class="prov-item">
+                <span class="prov-label">Version</span>
+                <span class="prov-value">v2.3.1</span>
+            </div>
+        </div>
+    </div>
+</section>

@@ -1,0 +1,149 @@
+<!-- Visual Flowchart Section -->
+<section class="architecture-section" id="visual-flowchart">
+    <div class="section-header">
+        <div class="section-number">10</div>
+        <h2>🔀 Complete System Flowchart</h2>
+        <p>Visual representation of data flow through the Greonomy platform</p>
+    </div>
+
+    <div class="flowchart-container">
+        <!-- Row 1: User Input -->
+        <div class="flow-row">
+            <div class="flow-node user-node">
+                <div class="node-icon">👤</div>
+                <div class="node-label">USER</div>
+            </div>
+        </div>
+
+        <div class="flow-arrow-down">
+            <div class="arrow-stem"></div>
+            <div class="arrow-head">▼</div>
+        </div>
+
+        <!-- Row 2: Input Methods -->
+        <div class="flow-row triple">
+            <div class="flow-node input-node">
+                <div class="node-icon">📐</div>
+                <div class="node-label">CAD Upload</div>
+                <div class="node-formats">STEP/IGES/STL</div>
+            </div>
+            <div class="flow-node input-node">
+                <div class="node-icon">🔍</div>
+                <div class="node-label">Material Search</div>
+                <div class="node-formats">Code/UUID</div>
+            </div>
+            <div class="flow-node input-node">
+                <div class="node-icon">💬</div>
+                <div class="node-label">NLP Query</div>
+                <div class="node-formats">Natural Language</div>
+            </div>
+        </div>
+
+        <div class="flow-arrow-down merge">
+            <div class="merge-lines">
+                <div class="merge-line left"></div>
+                <div class="merge-line center"></div>
+                <div class="merge-line right"></div>
+            </div>
+            <div class="arrow-head">▼</div>
+        </div>
+
+        <!-- Row 3: AI Intake -->
+        <div class="flow-row">
+            <div class="flow-node ai-node large">
+                <div class="node-header">
+                    <span class="pulse-dot"></span>
+                    <span>AI INTAKE LAYER</span>
+                </div>
+                <div class="node-processes">
+                    <span>CAD Parser</span>
+                    <span>NLP Matcher</span>
+                    <span>Confidence Scorer</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="flow-arrow-down branching">
+            <div class="arrow-stem"></div>
+            <div class="branch-split">
+                <div class="branch left"></div>
+                <div class="branch right"></div>
+            </div>
+        </div>
+
+        <!-- Row 4: Split - Registry & Governance -->
+        <div class="flow-row double">
+            <div class="flow-node registry-node">
+                <div class="node-icon">📦</div>
+                <div class="node-label">Material Registry</div>
+                <div class="node-sub">50K+ Materials</div>
+            </div>
+            <div class="flow-node governance-node">
+                <div class="node-icon">🔐</div>
+                <div class="node-label">Governance Queue</div>
+                <div class="node-sub">Admin Approval</div>
+            </div>
+        </div>
+
+        <div class="flow-arrow-down">
+            <div class="arrow-stem"></div>
+            <div class="arrow-head">▼</div>
+        </div>
+
+        <!-- Row 5: Intelligence Hub -->
+        <div class="flow-row">
+            <div class="flow-node intel-hub-node extra-large">
+                <div class="node-header">
+                    <span>🌍 SUSTAINABILITY INTELLIGENCE HUB</span>
+                </div>
+                <div class="hub-grid">
+                    <div class="hub-item green">LCA Engine</div>
+                    <div class="hub-item blue">Impact Analyzer</div>
+                    <div class="hub-item purple">Alternatives</div>
+                    <div class="hub-item teal">Circularity</div>
+                    <div class="hub-item orange">Optimizer</div>
+                    <div class="hub-item red">Compliance</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="flow-arrow-down">
+            <div class="arrow-stem"></div>
+            <div class="arrow-head">▼</div>
+        </div>
+
+        <!-- Row 6: Simulation -->
+        <div class="flow-row">
+            <div class="flow-node simulation-node">
+                <div class="node-icon">🎮</div>
+                <div class="node-label">What-If Simulation</div>
+                <div class="node-sub">Test scenarios before committing</div>
+            </div>
+        </div>
+
+        <div class="flow-arrow-down">
+            <div class="arrow-stem"></div>
+            <div class="arrow-head">▼</div>
+        </div>
+
+        <!-- Row 7: Outputs -->
+        <div class="flow-row quad">
+            <div class="flow-node output-node">
+                <div class="node-icon">📊</div>
+                <div class="node-label">Dashboard</div>
+            </div>
+            <div class="flow-node output-node">
+                <div class="node-icon">📄</div>
+                <div class="node-label">PDF Report</div>
+            </div>
+            <div class="flow-node output-node">
+                <div class="node-icon">{ }</div>
+                <div class="node-label">JSON/API</div>
+            </div>
+            <div class="flow-node output-node">
+                <div class="node-icon">🔗</div>
+                <div class="node-label">PLM Sync</div>
+            </div>
+        </div>
+    </div>
+</section>
